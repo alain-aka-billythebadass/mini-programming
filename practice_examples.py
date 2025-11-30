@@ -2,42 +2,18 @@
 
 import math
 
-# Example 1: Area of a circle
-print("Example 1: Area of a Circle")
-radius = float(input("Enter radius: "))
-area = math.pi * radius * radius
-print("Area is:", area)
+# 1: Area of Circle
+r = float(input("Radius: "))
+print("Area:", math.pi * r * r)
 
-# Example 2: Expression Solver
-print("\nExample 2: Expression Solver")
-def expression(a, b):
-    return (a - b) + (a * b)
+# 2: Expression Solver
+def expr(a, b): return (a - b) + (a * b)
+a = float(input("a: "))
+b = float(input("b: "))
+print("Result:", expr(a, b))
 
-a = float(input("Enter a: "))
-b = float(input("Enter b: "))
-print("Result is:", expression(a, b))
-
-# Example 3: ASCII Art
-print("\nExample 3: ASCII Art")
-choice = input("Choose 1 or 2: ")
-
-art1 = """
- /\_/\\
-( o.o )
- > ^ <
-"""
-
-art2 = """
- |\_/|
- |q p|   /}
- ( 0 )"""\\"""  
- |"^"`    |
- ||_/=\\__|
-"""
-
-if choice == "1":
-    print(art1)
-elif choice == "2":
-    print(art2)
-else:
-    print("Invalid choice")
+# 3: ASCII Art
+c = input("Art 1 or 2? ")
+art1 = " /\\_/\\\n( o.o )\n > ^ <"
+art2 = " |\\_/|\n |q p| /}\n ( 0 )\"\"\\\n |\"^\"` |\n ||_/=\\\\__|"
+print(art1 if c=="1" else art2 if c=="2" else "Invalid choice")
